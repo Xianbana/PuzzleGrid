@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PuzzleGrid</string>
+    <string name="delete_type">删除模式</string>
+    <string name="camera_type">相机壁纸</string>
+    <string name="wall_type">壁纸模式</string>
+    <string name="folder_type">路径管理</string>
+    <string name="move_type">移动模式</string>
+    <string name="large_type">大图浏览</string>
+    <string name="video_type">视频预览</string>
+    <string name="rename_type">重命名</string>
+    <string name="custom_move_type">自定义移动</string>
+    <string name="custom_share_type">文件分享</string>
+    <string name="widget_type">桌面组件</string>
+    <string name="widget_test">测试界面</string>
+</resources>

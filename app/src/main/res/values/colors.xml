@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+
+    <color name="button_color">#FFBB86FC</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="design_default_color_shadow_light">#ffffff</color>
+    <color name="design_default_color_shadow_dark">#d9d9d9</color>
+
+    <color name="main_bg_color">#f3efec</color>
+    <color name="add_bg_color">#f1eae2</color>
+    <color name="tag_se_color">#E7BF8D</color>
+    <color name="add_text_color">#817a74</color>
+    <color name="add_shadowColorDark">#bdb3a9</color>
+
+    <!-- 清新主色调 -->
+    <color name="primary">#4CAF50</color>        <!-- 清新绿 -->
+    <color name="primary_light">#C8E6C9</color>  <!-- 清新绿（浅） -->
+    <color name="primary_dark">#388E3C</color>   <!-- 清新绿（深） -->
+
+    <!-- 次级色 -->
+    <color name="accent">#FFBB86FC</color>         <!-- 清新黄（强调） -->
+    <color name="secondary">#03A9F4</color>      <!-- 清新蓝 -->
+    <color name="secondary_light">#B3E5FC</color>
+    <color name="secondary_dark">#0288D1</color>
+
+    <!-- 灰度色 -->
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_800">#424242</color>
+    <color name="gray_900">#212121</color>
+
+    <!-- 其他辅助色 -->
+    <color name="error">#C4F44336</color>          <!-- 错误红 -->
+    <color name="success">#4CAF50</color>        <!-- 成功绿 -->
+    <color name="warning">#FFEB3B</color>        <!-- 警告橙 -->
+    <color name="info">#f3f3f3</color>           <!-- 信息蓝 -->
+
+    <!-- 透明色 -->
+    <color name="transparent">#00000000</color>
+    <color name="light_blue_50">#FFE1F5FE</color>
+    <color name="light_blue_200">#FF81D4FA</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+
+    <!-- 分隔线颜色 -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- 鲜艳配色，用于九宫格底色轮换 -->
+    <color name="vivid_red">#FF3B30</color>
+    <color name="vivid_orange">#FF9500</color>
+    <color name="vivid_yellow">#FFCC00</color>
+    <color name="vivid_green">#34C759</color>
+    <color name="vivid_teal">#30D158</color>
+    <color name="vivid_cyan">#32ADE6</color>
+    <color name="vivid_blue">#007AFF</color>
+    <color name="vivid_indigo">#5856D6</color>
+    <color name="vivid_purple">#AF52DE</color>
+    <color name="vivid_pink">#FF2D55</color>
+</resources>

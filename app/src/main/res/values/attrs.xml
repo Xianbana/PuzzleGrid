@@ -1,0 +1,6 @@
+<resources>
+    <declare-styleable name="PuzzleRectView">
+        <attr name="prv_color" format="color" />
+        <attr name="prv_cornerRadius" format="dimension" />
+    </declare-styleable>
+</resources>
